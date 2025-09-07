@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="main.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <section>
+        <nav>
+            <p><strong>NONO OUOGUEP <span class="brillance">MERVEILLE</span></strong>  </p>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#a propos">À propos</a></li>
+                <li><a href="#mes projets">Projets</a></li>
+                <li><a href="#mes competences">Compétences</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </section>
+
+    <section id="accueil" >
+        <div>
+            <p>Je suis <span class="brillance">Laeticia</span>,
+                Développeuse web <br> passionnée par le développement Frontend et le Web design!
+            </p>
+            <a href="#mes projets" class="download-btn">Voir mes projets</a>
+        </div>
+            <img src="WhatsApp Image 2025-09-05 at 13.08.44.jpeg" alt="photo de decoration">
+    </section>
+
+    <section class="about">
+        <div class="about-text">
+            <h1 id="a propos">À propos</h1>
+            <p>
+                Je m’appelle <span class="brillance"> NONO LAETICIA</span>, passionné par la 
+                <br> création de sites web modernes et interactifs.
+            </p>
+            <p>
+                Je suis actuellement étudiante en <span>développement web</span>, 
+                <br> et je cherche à améliorer mes compétences en JavaScript, HTML et CSS. 
+            </p>
+            <p>
+                J’adore transformer mes idées en projets concrets 
+                <br> et expérimenter avec les nouvelles technologies.
+            </p>
+            <a href="CV NONO OUOGUEP merveille laeticia 3.pdf" download="CV_NONO_OUOGUEP_merveille_laeticia.pdf" class="download-btn">
+                    Télécharger mon CV
+            </a>
+        </div>
+        
+        <img src="WhatsApp Image 2025-07-29 at 12.14.44.jpeg" alt="photo de profil">
+            
+    </section>
+
+    <section>
+        <h1 id="mes projets">Mes Projets</h1>
+        <div>
+            <div>
+                <p>Un mini jeu interactif en JavaScript qui utilise des événements DOM.</p>
+                <p>#html,#css,#js</p>
+                <input type="button" value="Voir">
+            </div>
+            <div>
+                <p>Un site web de portfolio personnel pour présenter mes projets et compétences.</p>
+                <p>#html,#css,#js</p>
+                <input type="button" value="Voir">
+            </div>
+            <div>
+                <p>Un site web de recettes de cuisine avec des fonctionnalités de recherche et de filtrage.</p>
+                <p>#html,#css,#js</p>
+                <input type="button" value="Voir">
+            </div>
+        </div>
+        
+    </section>
+
+    <section>
+        <h1 id="mes competences">Mes Compétences</h1>
+        <div>
+            <div>
+                <h3>Soft Skills</h3>
+
+                <label for="file">Gestion de projet</label>
+                <progress id="file" max="100" value="70">70%</progress>
+
+                <label for="file">Resolution de probleme</label>
+                <progress id="file" max="100" value="50">50%</progress>
+
+                <label for="file">Adaptabilite</label>
+                <progress id="file" max="100" value="90">90%</progress>
+            </div>
+
+            <div>
+                <h3>Hard Skills</h3>
+
+                <label for="file">HTML</label>
+                <progress id="file" max="100" value="70">70%</progress>
+
+                <label for="file">CSS</label>
+                <progress id="file" max="100" value="70">70%</progress>
+
+                <label for="file">JavaScript</label>
+                <progress id="file" max="100" value="40">40%</progress>
+
+                <label for="file">VS Code</label>
+                <progress id="file" max="100" value="90">90%</progress>
+                
+            </div>
+        </div>
+        
+    </section>
+
+    <section id="contact">
+        <form action="">
+            <p>
+                Vous avez un <span class="brillance">projet en tête?</span> <br>
+                N'hésitez pas à <span class="brillance"> me contacter</span>
+            </p>
+            <!-- <div class="row-fields"> -->
+                <!-- <div> -->
+                    <label for="surname">Votre prénom</label>
+                    <input type="text" id="surname" name="surname" placeholder="John" required>
+                <!-- </div> -->
+                <!-- <div> -->
+                    <label for="name">Votre nom</label>
+                    <input type="text" id="name" name="name" placeholder="Fotso" required>
+                <!-- </div> -->
+            <!-- </div> -->
+            <label for="sujet">Votre sujet</label>
+            <input type="text" id="sujet" name="name" 
+                placeholder="Developpement d'un site vitrine" required>
+
+            <input type="text" id="message" name="message" placeholder="Entrer la description de votre projet" required>
+            <!-- <textarea id="message" name="message" placeholder="Entrer la description de votre projet" required></textarea> -->
+
+            <input type="submit" value="Envoyer">
+        </form>
+    </section>
+
+<footer>
+
+    <p>
+        Designed by <span class="brillance">Laeticia</span> with HTML CSS JS
+    </p>
+    <p>
+        Tous droits réservés - 2025
+    </p>
+</footer>
+
+</body>
+</html>
